@@ -1,5 +1,7 @@
 ## Documentation Directory
 ### [[Home]]
+- 
+### [[Getting Started]]
 - [[How To Use]]
 - [[Template Header]]
 - [[Template Page]]
