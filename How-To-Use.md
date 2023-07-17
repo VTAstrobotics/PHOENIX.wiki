@@ -17,6 +17,8 @@
 - Add your new page to the sidebar under the correct section.
   - This is done by clicking the pencil (edit) icon on the sidebar. It should be pretty intuitive from the other pages that exist.
   - This helps keep the pages organized and easy for others to find what they need, including FutureYou.
+- Similarly, add your new page to the corresponding header page.
+  - Please take care to order them the same. Some of us have OCD.
 
 ***
 
