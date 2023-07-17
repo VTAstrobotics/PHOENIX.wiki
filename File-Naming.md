@@ -37,6 +37,7 @@ Each subsystem will get its own file, but **the subsystem number still needs to 
 Assembly Number: The top level assembly for a sub system gets 00. Main subsystems get 10, 20, 30…. Assemblies within a subsystem get 11, 27, 32 ect.
 
 Purchased parts get a vendor number 
+
 98 [McMASTER-CARR](https://www.mcmaster.com/)
 97 [Andy MarK](https://www.andymark.com/)
 
