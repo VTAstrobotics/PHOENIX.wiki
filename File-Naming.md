@@ -9,35 +9,36 @@
 
 ## Purpose
 This naming system is meant to simplify finding and communicating about CAD files. Each file is given a unique number that communicates information about the file and makes it easy to find in the file explorer. The rules for making the file name are meant to be simple and flexible. 
-adding more so the page is longer
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
 
 ## Structure
 [SS](#SS)-[AA](#AA)-[PP](#PP)-[II](#PP)_[Description](#Description)
 
+Using this naming system results in a file that looks like this:
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/367311a1-92c3-4702-92a7-dc66c0683bc5)
+
+(*This example is the Drive/Chassis subsystem from the 2022-2023 season and will be used throughout the CAD documentation because it is awesome*)
+
+The naming system works because of how file explorer sorts files (when you sort by name)
+  1. Symbols (eg. ~, -, and _)
+  2. Numbers (small to large)
+  3. Letters (alphabetical)
+
   ### SS
-Subsystem Number: Main scoring [Dig] 01 Secondary scoring [Dump] 02 Drive/Chassis [03] so on…
-99 for purchased parts
+
+Subsystem Number: 
+  - 01: Main scoring 
+  - 02: Secondary scoring
+  - 03: Drive/Chassis
+
+Each subsystem will get its own file, but **the subsystem number still needs to be included**.
+
   ### AA
-Assembly Number: Top level assembly for sub system gets 00. Main subsystems get 10, 20, 30…. Assemblies within a subsystem get 11, 27, 32 ect.
-Purchased parts get a vendor number 01 Mcmaster 12 Lowes ect. 
+Assembly Number: The top level assembly for a sub system gets 00. Main subsystems get 10, 20, 30…. Assemblies within a subsystem get 11, 27, 32 ect.
+
+Purchased parts get a vendor number 
+  98 [McMASTER-CARR](https://www.mcmaster.com/)
+  97 [Andy MarK](https://www.andymark.com/)
 
   ### PP
 Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
