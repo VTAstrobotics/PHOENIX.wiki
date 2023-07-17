@@ -6,11 +6,11 @@
 - [Content](#no-spaces-in-tag)
   - [Custom Small](#custom-tag)
 
-# Prerequisites
+## Purpose
 To understand the content in this page, you should know how to
 - Read
 
-# No spaces in tag
+## Structure
 Oh yeah, this is content time.
 
 ## <a name="custom-tag">Whatever text you want</a>
