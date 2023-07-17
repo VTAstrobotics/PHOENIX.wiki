@@ -1,0 +1,1 @@
+This page will contain some content about how to use the wiki :)
