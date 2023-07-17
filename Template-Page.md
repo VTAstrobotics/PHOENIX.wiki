@@ -8,9 +8,7 @@
 
 # Prerequisites
 To understand the content in this page, you should know how to
-- Read 
-- Use a computer
-- Copy and paste
+- Read
 
 # No spaces in tag
 Oh yeah, this is content time.
