@@ -1,6 +1,6 @@
 ## Documentation Directory
 
-- [[Home]]
-  - [[How To Use]]
-  - [[Template Header]]
-  - [[Template Page]]
+### [[Home]]
+- [[How To Use]]
+- [[Template Header]]
+- [[Template Page]]
