@@ -2,8 +2,8 @@
 
 ***
 ### Contents
-- [Prerequisites](#prerequisites)
-- [Content](#no-spaces-in-tag)
+- [Purpose](#prerequisites)
+- [Structure](#Structure)
   - [Custom Small](#custom-tag)
 
 ## Purpose
