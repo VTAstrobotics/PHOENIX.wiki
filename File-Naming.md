@@ -13,48 +13,13 @@ This naming system is meant to simplify finding and communicating about CAD file
 ## Structure
 [SS](#SS)-[AA](#AA)-[PP](#PP)-[II](#PP)_[Description](#Description)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-2
-
-### SS
+  ### SS
 Subsystem Number: Main scoring [Dig] 01 Secondary scoring [Dump] 02 Drive/Chassis [03] so on…
 99 for purchased parts
 ### AA
 
-### PP
+  ### PP
 
-### II
+  ### II
 
-### Description
+  ### Description
