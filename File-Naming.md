@@ -13,5 +13,5 @@ To understand the content in this page, you should know how to
 ## Structure
 Oh yeah, this is content time.
 
-## <a name="custom-tag">Whatever text you want</a>
+# SS
 More content goes here.
