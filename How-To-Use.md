@@ -1,12 +1,18 @@
-# This page is a work in progress. If you are seeing it now please chill
-This page will contain some content about how to use the wiki :)
+<p align="center"><b>Objective:</b> This page will show how to use the wiki :)</p>
 
-## How To Find Stuff
+***
+### Contents
+- [How to find stuff](#how-to-find-stuff)
+- [How to contribute docs](#how-to-contribute-docs)
+- [Tips, tricks, & avoiding pitfalls](#tips-tricks--avoiding-pitfalls)
+- [Cardinal sins](#cardinal-sins)
+
+## How to find stuff
 - 
 
 ***
 
-## How To Contribute Docs
+## How to contribute docs
 - Use the templates
 - Add your new page to the sidebar under the correct section.
   - This is done by clicking the pencil (edit) icon on the sidebar. It should be pretty intuitive from the other pages that exist.
@@ -14,12 +20,13 @@ This page will contain some content about how to use the wiki :)
 
 ***
 
-## Tips, Tricks, & Avoiding Pitfalls
+## Tips, tricks, & avoiding pitfalls
 - For a link to a place within the same page, you can customize it, but the tag **cannot** have spaces.
+- SAVE! Commit early, commit often. You cannot save too much.
 
 ***
 
-## Deadly Sins
+## Cardinal sins
 -Not using preview to verify your formatting works
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/11083499/5aecce68-cc93-4efc-9e5f-29188af9857e)
