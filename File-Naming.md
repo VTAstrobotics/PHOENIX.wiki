@@ -1,7 +1,7 @@
 ***
 # Contents
   - [Purpose](#prerequisites)
-  - [Structure](#Structure)
+  - [Structure](#structure)
     - [SS](###SS)
     - [AA](###AA)
     - [PP](###PP)
