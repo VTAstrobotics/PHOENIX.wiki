@@ -16,10 +16,14 @@ This naming system is meant to simplify finding and communicating about CAD file
   ### SS
 Subsystem Number: Main scoring [Dig] 01 Secondary scoring [Dump] 02 Drive/Chassis [03] so on…
 99 for purchased parts
-### AA
+  ### AA
+Assembly Number: Top level assembly for sub system gets 00. Main subsystems get 10, 20, 30…. Assemblies within a subsystem get 11, 27, 32 ect.
+Purchased parts get a vendor number 01 Mcmaster 12 Lowes ect. 
 
   ### PP
+Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
 
   ### II
-
+Index Number: Used for extraneous circumstances. Eg parts of assemblies being treated as parts, different versions of the same part. Can be left out if not needed. 
   ### Description
+Plane english description of part or assembly. Two to four words/numbers with underscores. 
