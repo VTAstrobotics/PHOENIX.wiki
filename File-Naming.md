@@ -1,3 +1,5 @@
+<p align="center"><b>Objective:</b> To provide a documentation template for Project PHOENIX.</p>
+
 ***
 # Contents
   - [Purpose](#purpose)
