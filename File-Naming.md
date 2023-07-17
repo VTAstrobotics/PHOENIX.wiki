@@ -34,9 +34,13 @@ Subsystem Number:
 Each subsystem will get its own file, but **the subsystem number still needs to be included**.
 
   ### AA
-Assembly Number: The top level assembly for a sub system gets 00. Main subsystems get 10, 20, 30…. Assemblies within a subsystem get 11, 27, 32 ect.
+Assembly Number: The top level assembly for a sub system gets 00. Main assemblies get 10, 20, 30…. Subassemblies within a 11, 27, 32.
 
 *I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
+
+Example:
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/6386aef2-752e-46f7-9ae8-7732b8745259)
 
 Purchased parts get a vendor number in place of a assembly number.
 
