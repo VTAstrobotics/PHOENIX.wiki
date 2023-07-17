@@ -1,17 +1,17 @@
 ***
 # Contents
-  - [Purpose](#prerequisites)
+  - [Purpose](#purpose)
   - [Structure](#structure)
-    - [SS](###SS)
-    - [AA](###AA)
-    - [PP](###PP)
-    - [II](###II)
+    - [SS](###ss)
+    - [AA](###aa)
+    - [PP](###pp)
+    - [II](###ii)
 
 ## Purpose
 This naming system is meant to simplify finding and communicating about CAD files. Each file is given a unique number that communicates information about the file and makes it easy to find in the file explorer. The rules for making the file name are meant to be simple and flexible. 
 
 ## Structure
-[SS](#SS)-[AA](#AA)-[PP](#PP)-[II](#PP)_[Description](#Description)
+[SS](#ss)-[AA](#aa)-[PP](#pp)-[II](#ii)_[Description](#description)
 
 Using this naming system results in a file that looks like this:
 
