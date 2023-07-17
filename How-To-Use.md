@@ -14,6 +14,11 @@ This page will contain some content about how to use the wiki :)
 
 ***
 
+## Tips, Tricks, & Avoiding Pitfalls
+- For a link to a place within the same page, you can customize it, but the tag **cannot** have spaces.
+
+***
+
 ## Deadly Sins
 -Not using preview to verify your formatting works
 
