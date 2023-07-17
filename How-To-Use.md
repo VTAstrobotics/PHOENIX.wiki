@@ -38,4 +38,5 @@
   -
   -
 - Reiterate a page's title as a header. This is redundundant as GitHub shows the title on the page already.
+- Not writing an edit message.
 - BTW, [here's](https://meta.stackoverflow.com/questions/285551/why-should-i-not-upload-images-of-code-data-errors#:~:text=Images%20require%20more%20bandwidth%20than,byte%20and%20every%20millisecond%20count.) the link to why uploading an image where text would work fine is terrible.
