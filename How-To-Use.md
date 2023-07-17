@@ -7,7 +7,10 @@ This page will contain some content about how to use the wiki :)
 ***
 
 ## How To Contribute Docs
-- Use the templates.
+- Use the templates
+- Add your new page to the sidebar under the correct section.
+  - This is done by clicking the pencil (edit) icon on the sidebar. It should be pretty intuitive from the other pages that exist.
+  - This helps keep the pages organized and easy for others to find what they need, including FutureYou.
 
 ***
 
