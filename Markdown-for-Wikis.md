@@ -1,5 +1,6 @@
-This page will be an example to show formatting with markdown for Project PHOENIX documentation.
+<p align="center"><b>Objective:</b> This page will be an example to show formatting with markdown for Project PHOENIX documentation.</p>
 
+***
 ### Table of Contents
 - [Big header](#big-header)
   - [Small header](#custom-tag)
