@@ -1,7 +1,7 @@
 <p align="center"><b>Objective:</b> To provide a documentation template for Project PHOENIX.</p>
 
 ***
-### Contents
+# Contents
 - [Purpose](#prerequisites)
 - [Structure](#Structure)
   - [Custom Small](#custom-tag)
@@ -13,5 +13,5 @@ To understand the content in this page, you should know how to
 ## Structure
 Oh yeah, this is content time.
 
-# SS
+### SS
 More content goes here.
