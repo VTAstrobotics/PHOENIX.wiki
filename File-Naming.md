@@ -42,6 +42,10 @@ Example:
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/6386aef2-752e-46f7-9ae8-7732b8745259)
 
+Notice how the assembly tree structure (left) is mirrored in the file explorer. 
+
+*10 points to whomever can tell me the two things I did wrong in this example*
+
 Purchased parts get a vendor number in place of a assembly number.
 
 98 [McMASTER-CARR](https://www.mcmaster.com/)
