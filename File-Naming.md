@@ -1,4 +1,4 @@
-<p align="center"><b>Objective:</b> To provide a documentation template for Project PHOENIX.</p>
+<p align="center"><b>Objective:</b> Explain the use our file naming system.</p>
 
 ***
 # Contents
