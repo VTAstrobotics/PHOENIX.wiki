@@ -64,34 +64,5 @@ Part Number: Each part in an assembly gets its own number. Can be chronological 
 Index Number: Used for extraneous circumstances. Eg parts of assemblies being treated as parts, different versions of the same part. Can be left out if not needed. 
 adding more so the page is longer
 
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-adding more so the page is longer
-
-
   ### Description
 Plane english description of part or assembly. Two to four words/numbers with underscores. 
