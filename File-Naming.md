@@ -75,7 +75,7 @@ Rules:
   - Keep descriptions short two to four words/numbers. 
 
 Recommendations:
-  - The description should be a plane English description of the file that anyone with a reasonable technical background can understand
+  - The description should be a plane English description of the file that anyone with a reasonable technical background can understand (eg. BASE_PLATE or M4_SOCKET_HEAD)
   - All letters should be uppercase unless that would interfere with the meaning (eg mm, in, or letters in stock numbers) 
   - You do not need to include what assembly or subsystem the file is related to as this should be taken care of by the number.
 
