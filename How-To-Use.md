@@ -1,9 +1,10 @@
-<p align="center"><b>Objective:</b> This page will show how to use the wiki :)</p>
+<p align="center"><b>Objective:</b> To show how to use the wiki :)</p>
 
 ***
 ### Contents
 - [How to find stuff](#how-to-find-stuff)
 - [How to contribute docs](#how-to-contribute-docs)
+  - [First steps](#first-steps)
 - [Tips, tricks, & avoiding pitfalls](#tips-tricks--avoiding-pitfalls)
 - [Cardinal sins](#cardinal-sins)
 
@@ -13,7 +14,8 @@
 ***
 
 ## How to contribute docs
-- Use the templates
+### First steps
+- Use the templates ([header template](https://github.com/VTAstrobotics/PHOENIX/wiki/Template-Header), [page template](https://github.com/VTAstrobotics/PHOENIX/wiki/Template-Page))
 - Add your new page to the sidebar under the correct section.
   - This is done by clicking the pencil (edit) icon on the sidebar. It should be pretty intuitive from the other pages that exist.
   - This helps keep the pages organized and easy for others to find what they need, including FutureYou.
