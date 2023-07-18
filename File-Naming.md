@@ -42,6 +42,7 @@ Assembly Number: The top level assembly for a sub system gets 00. Main assemblie
 *I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
 
 Example:
+![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/65ea0604-e780-48da-9d98-46e451866f17)
 
 Notice how the assembly tree structure (left) is mirrored in the file explorer. 
 
