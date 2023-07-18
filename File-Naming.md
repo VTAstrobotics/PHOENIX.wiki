@@ -22,6 +22,10 @@ Using this naming system results in a file that looks like this:
 
 (*This example is the Drive/Chassis subsystem from the 2022-2023 season and will be used throughout the CAD documentation because it is awesome*)
 
+Generally this system organizes parts and assemblies by what they are components of.
+
+01-23-45 is the 45th part of the assembly 01-23-00 which is a subassembly of 01-20-00 which is an main assembly of 01-00-00 which is a subsystem of 00-00-00 the complete robot.
+
 The naming system works because the file explorer sorts files (when you sort by name) in this order
   1. Symbols (eg. ~, -, and _)
   2. Numbers (small to large)
