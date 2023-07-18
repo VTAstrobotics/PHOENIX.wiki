@@ -24,7 +24,11 @@ Using this naming system results in a file that looks like this:
 
 Generally this system organizes parts and assemblies by what they are components of.
 
+Example:
 01-23-45 is the 45th part of the assembly 01-23-00 which is a subassembly of 01-20-00 which is an main assembly of 01-00-00 which is a subsystem of 00-00-00 the complete robot.
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/2f64d02e-b8e5-407d-98c3-3f315b71b9b0)
+
 
 The naming system works because the file explorer sorts files (when you sort by name) in this order
   1. Symbols (eg. ~, -, and _)
