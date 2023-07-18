@@ -43,8 +43,6 @@ Assembly Number: The top level assembly for a sub system gets 00. Main assemblie
 
 Example:
 
-![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/65ea0604-e780-48da-9d98-46e451866f17)
-
 Notice how the assembly tree structure (left) is mirrored in the file explorer. 
 
 *10 points to whomever can tell me the two things I did wrong in this example*
