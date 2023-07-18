@@ -59,7 +59,12 @@ Purchased parts get a vendor number in place of a assembly number.
 Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
 
   ### II
-Index Number: Used for extraneous circumstances. Eg parts of assemblies being treated as parts, different versions of the same part. Can be left out if not needed. 
+Index Number: Used for extraneous circumstances. Leave out if not needed.
+
+Examples:
+  - Parts of assemblies being treated as parts, 
+  - Different versions of the same part
+  - Parts saved in different formats(.stp, .DXF, .PDF, etc.)
 
   ### Description
 The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
@@ -69,7 +74,7 @@ Rules:
 
   - Always put an "_" between the part (or index) number and the description
 
-  - Keep descriptions short two to four words/numbers. 
+  - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
 
 Recommendations:
   - The description should be a plane English description of the file that anyone with a reasonable technical background can understand (eg. BASE_PLATE or M4_SOCKET_HEAD)
