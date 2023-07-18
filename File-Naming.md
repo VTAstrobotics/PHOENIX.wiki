@@ -22,7 +22,7 @@ Using this naming system results in a file that looks like this:
 
 (*This example is the Drive/Chassis subsystem from the 2022-2023 season and will be used throughout the CAD documentation because it is awesome*)
 
-The naming system works because of how file explorer sorts files (when you sort by name)
+The naming system works because the file explorer sorts files (when you sort by name) in this order
   1. Symbols (eg. ~, -, and _)
   2. Numbers (small to large)
   3. Letters (alphabetical)
