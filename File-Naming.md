@@ -65,4 +65,18 @@ Index Number: Used for extraneous circumstances. Eg parts of assemblies being tr
 adding more so the page is longer
 
   ### Description
-Plane english description of part or assembly. Two to four words/numbers with underscores. 
+The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
+
+Rules:
+  - Descriptions cannot include "-" or spaces. Use "_" for spaces
+
+  - Always put an "_" between the part (or index) number and the description
+
+  - Keep descriptions short two to four words/numbers. 
+
+Recommendations:
+  - The description should be a plane English description of the file that anyone with a reasonable technical background can understand
+  - All letters should be uppercase unless that would interfere with the meaning (eg mm, in, or letters in stock numbers) 
+  - You do not need to include what assembly or subsystem the file is related to as this should be taken care of by the number.
+
+For stock parts include the stock number at the end of the description for redundancy. 
