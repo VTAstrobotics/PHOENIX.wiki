@@ -1,6 +1,8 @@
-<p align="center"><b>Objective:</b> This page will be an example to show formatting with markdown for Project PHOENIX documentation.</p>
+<p align="center"><b>Objective:</b> To show formatting examples & tips with Markdown for Project PHOENIX documentation.</p>
 
 ***
+`<p align="center"><b>Objective:</b> To show formatting examples & tips with Markdown for Project PHOENIX documentation.</p>`\
+`***` (for the line)
 ### Table of Contents
 - [Big header](#big-header)
   - [Small header](#custom-tag)
@@ -20,3 +22,22 @@ You can **bold**, _italicize_, ***both***, `code`, ~~strikethrough~~, <sub>subsc
 > You can also use block-quotes.
 
 `> You can also use block-quotes.`
+
+# Understanding the table of contents
+The easiest way to make a link to a header within your page is to automatically let Markdown define out your tag.
+> A `tag` is a lowercase-only, custom key with no spaces.
+
+If you choose this route, _your tag will be the same as the content of the line you link to, with invalid characters replaced by a `-` or deleted._\
+**For example,** the tag for the line
+> I'm so cool
+
+would be `im-so-cool`. Notice how the spaces (` `) were replaced with hyphens (`-`), and the apostrophe (`'`) was deleted.
+
+A quick way to check what your tag would be is to write the header and then `Preview` it. So I could write\
+`# I'm so cool`\
+and in the `Preview` pane, after hovering my mouse on the text, it would have a link to the left of it, like this:\
+![im-so-cool](https://github.com/VTAstrobotics/PHOENIX/assets/11083499/a59d5123-a286-4943-8307-71d3a2a5c0d8)
+# I'm so cool
+By hovering over that link, at the bottom of your window, you will see the tag at the end of the URL:
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/11083499/5bc9a243-feab-4677-9188-0e07caaf70f1)\
+The part after the `#` is your tag! (`im-so-cool`)
