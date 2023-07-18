@@ -42,11 +42,10 @@ Assembly Number: The top level assembly for a sub system gets 00. Main assemblie
 *I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
 
 Example:
-![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/65ea0604-e780-48da-9d98-46e451866f17)
+![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/fbba0815-6d20-4908-835c-110eca4b310b)
 
-Notice how the assembly tree structure (left) is mirrored in the file explorer. 
+Notice how the assembly tree structure (left) is mirrored in the file explorer. *10 points to whomever can tell me the two things I did wrong in this example*
 
-*10 points to whomever can tell me the two things I did wrong in this example*
 
 Purchased parts get a vendor number in place of a assembly number.
 
@@ -61,7 +60,6 @@ Part Number: Each part in an assembly gets its own number. Can be chronological 
 
   ### II
 Index Number: Used for extraneous circumstances. Eg parts of assemblies being treated as parts, different versions of the same part. Can be left out if not needed. 
-adding more so the page is longer
 
   ### Description
 The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
