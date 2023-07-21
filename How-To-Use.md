@@ -1,4 +1,4 @@
-<p align="center"><b>Objective:</b> To show how to use the wiki :)</p>
+<h2 align="center">Objective: To show how to use the wiki :)</h>
 
 ***
 ### Contents
