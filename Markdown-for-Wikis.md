@@ -49,8 +49,8 @@ EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
 </details>
 
 `<details>`\
-  `<summary>HEADER</summary>`
-
+  `<summary>HEADER</summary>`\
+` `\
 `EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.`\
 `</details>`\
 ` `\
