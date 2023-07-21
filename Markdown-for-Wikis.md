@@ -1,4 +1,4 @@
-<h2 align="center"><b>Objective:</b> To show formatting examples & tips with Markdown for Project PHOENIX documentation.</h>
+<h2 align="center"><b>Objective:</b> To show formatting examples & tips with Markdown.</h>
 
 ***
 `<p align="center"><b>Objective:</b> To show formatting examples & tips with Markdown for Project PHOENIX documentation.</p>`\
