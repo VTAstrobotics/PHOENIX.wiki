@@ -47,3 +47,11 @@ The part after the `#` is your tag! (`im-so-cool`)
 
 EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
 </details>
+
+`<details>`\
+  `<summary>HEADER</summary>`
+
+`EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.`\
+`</details>`\
+` `\
+Please note the empty lines after the `</summary>` and `</details>` closing tags.
