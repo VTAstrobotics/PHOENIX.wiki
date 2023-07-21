@@ -41,3 +41,9 @@ and in the `Preview` pane, after hovering my mouse on the text, it would have a 
 By hovering over that link, at the bottom of your window, you will see the tag at the end of the URL:
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/11083499/5bc9a243-feab-4677-9188-0e07caaf70f1)\
 The part after the `#` is your tag! (`im-so-cool`)
+
+<details>
+  <summary>HEADER</summary>
+
+EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
+</details>
