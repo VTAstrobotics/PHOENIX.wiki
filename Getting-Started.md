@@ -1,4 +1,4 @@
-<p align="center"><b>Objective:</b> To provide meta documentation for Project PHOENIX.</p>
+<h2 align="center">Objective: To provide meta documentation for Project PHOENIX.</h>
 
 ***
 ## Contents
