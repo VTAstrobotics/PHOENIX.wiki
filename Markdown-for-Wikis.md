@@ -1,8 +1,6 @@
-<h2 align="center"><b>Objective:</b> To show formatting examples & tips with Markdown.</h>
+<h2 align="center">Objective: To show formatting examples & tips with Markdown.</h>
 
-***
-`<p align="center"><b>Objective:</b> To show formatting examples & tips with Markdown for Project PHOENIX documentation.</p>`\
-`***` (for the line)
+`<h2 align="center">Objective: To show formatting examples & tips with Markdown.</h>`\
 ### Table of Contents
 - [Big header](#big-header)
   - [Small header](#custom-tag)
