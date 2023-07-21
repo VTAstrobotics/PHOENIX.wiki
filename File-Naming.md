@@ -59,7 +59,7 @@ Purchased parts get a vendor number in place of a assembly number.
 
 98 [McMASTER-CARR](https://www.mcmaster.com/)
 
-97 [Andy MarK](https://www.andymark.com/)
+97 [Andy Mark](https://www.andymark.com/)
 
 96 [Flipsky](https://flipsky.net/collections/e-skateboard)
 
