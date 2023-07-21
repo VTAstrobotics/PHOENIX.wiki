@@ -54,11 +54,13 @@ Assembly Number: The top level assembly for a sub system gets 00. Main assemblie
 *I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
 
 Example:
+
 ![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/fbba0815-6d20-4908-835c-110eca4b310b)
 
 Notice how the assembly tree structure (left) is mirrored in the file explorer. *10 points to whomever can tell me the two things I did wrong in this example*
 
-
+<details>
+<summary>Stock Parts</summary>
 Purchased parts get a vendor number in place of a assembly number.
 
 98 [McMASTER-CARR](https://www.mcmaster.com/)
@@ -66,6 +68,8 @@ Purchased parts get a vendor number in place of a assembly number.
 97 [Andy Mark](https://www.andymark.com/)
 
 96 [Flipsky](https://flipsky.net/collections/e-skateboard)
+
+</details>
 
   ### PP
 Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
