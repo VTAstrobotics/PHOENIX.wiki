@@ -32,9 +32,11 @@ Example:
 <details>
 <summary>Why it works</summary>
 The naming system works because the file explorer sorts files (when you sort by name) in this order
+
  1. Symbols (eg. ~, -, and _)
  2. Numbers (small to large)
  3. Letters (alphabetical)
+
 </details>
 
   ### SS
