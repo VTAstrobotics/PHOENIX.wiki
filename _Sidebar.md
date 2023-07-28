@@ -9,3 +9,4 @@
 
 ### [[CAD and Data Management]]
 - [[File Naming]]
+- [[File Properties]]
