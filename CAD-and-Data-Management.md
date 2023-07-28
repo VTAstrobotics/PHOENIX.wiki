@@ -3,3 +3,4 @@
 ***
 ## Contents
 - [[File Naming]]
+- [[File Properties]]
