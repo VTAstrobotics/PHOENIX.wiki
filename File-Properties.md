@@ -19,15 +19,10 @@ File properties can be used to attach important information relevant to cad file
 We will use this file properties template to standardize properties and make it easier to view file properties. 
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f406cb82-afce-44c1-be5f-5cfdcc35201d)
-Using this naming system results in a file that looks like this
 
 ##ID
-Subsystem Number: 
-  - 01: Main scoring 
-  - 02: Secondary scoring
-  - 03: Drive/Chassis
 
-Each subsystem will get its own file, but **the subsystem number still needs to be included**.
+Put the first 8 characters of the file name here (see ID# in [file naming](#file_naming).)
 
   ### AA
 Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
