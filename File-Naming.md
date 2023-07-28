@@ -46,7 +46,7 @@ Subsystem Number:
   - 02: Secondary scoring
   - 03: Drive/Chassis
 
-Each subsystem will get its own file, but **the subsystem number still needs to be included**.
+Each subsystem will get its own folder, but **the subsystem number still needs to be included**.
 
   ### AA
 Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
