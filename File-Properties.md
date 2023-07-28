@@ -22,7 +22,7 @@ We will use this file properties template to standardize properties and make it 
 
 ##ID
 
-Put the first 8 characters of the file name here (see ID# in [file naming](#file_naming).)
+Put the first 8 characters of the file name here (see ID# in [[File Naming]].)
 
   ### AA
 Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
