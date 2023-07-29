@@ -3,6 +3,7 @@
 ***
 # Contents
   - [Background](#background)
+  - [Example](#example)
   - [Lightweight Mode](#lightweight-mode)
   - [Mates](#mates)
   - [Subassemblies](#subassemblies)  
@@ -11,7 +12,7 @@
   - [II](#ii)
   - [Description](#description)
 
-## Background
+  ## Background
 The two computer things that SOLIDWORKS uses the most are RAM and your graphics card. Generally RAM is used for understanding what the file is (rebuilding, calculating mates, finding references) while graphics is used for showing you what the part looks like calculating lighting stuff and drawing the edges of models.**By far the thing that will slow loading files and cause crashes the most is RAM usage.** Fortunately this is the easier usage to cut down on significantly. 
 
 <details>
@@ -19,7 +20,7 @@ The two computer things that SOLIDWORKS uses the most are RAM and your graphics 
 I'm a MechE. I don't know how computers work. This could all be wildly inaccurate, but the following tips do work. 
 </details>
 
-##Example
+  ##Example
 For an example here is the 2022-2023 chassis before and after using these tricks.
 
 Before: (6+ min open time)
@@ -36,27 +37,22 @@ These images use the assembly visualization function in SOLIDWORKS and show the 
 
 *Assembly visualization can be used to view lots of properties like mass*. 
 
-## Lightweight Mode
+  ## Lightweight Mode
 Lightweight mode is a very easy way to speed up loading big assemblies. Lightweight mode changes how SOLIDWORKS loads component parts and assemblies. Subassemblies loaded this way don't load their components and parts don't load their features. Taking components out of light weight mode for measuring, mating, or editing is as easy as clicking on them or opening their drop down in the feature tree.
+
+The best way to open things in lightweight mode is to change the large assembly settings. Set the lightweight cutoff based on your computer performance. For reference each subsystem will be about 100 components. 
 
 ![CAD documentation images (4)](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f69bf301-50f5-4357-88da-040519b6a966)
 
-## Mates
-[SS](#ss)-[AA](#aa)-[PP](#pp)-[II](#ii)_[Description](#description)
+You can also specify the mode in which you want to open an assembly in the open dialogue. 
 
-Using this naming system results in a file that looks like this:
+![CAD documentation images (5)](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/e20ca053-247f-46ab-a165-d9ebcff01dd5)
 
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/367311a1-92c3-4702-92a7-dc66c0683bc5)
+  ## Mates
 
-(*This example is the Drive/Chassis subsystem from the 2022-2023 season and will be used throughout the CAD documentation because it is awesome*)
+Reducing the number of mates SOLIDWORKS has to solve in an assembly is a good way to improve performance. The two best ways to do this are [subassemblies](#subassemblies) and lock rotation. Using subassemblies reduces the number of mates SOLIDWORKS has to solve in the top level assembly. 
 
-Generally this system organizes parts and assemblies by what they are components of.
-
-Example:
-01-23-45 is the 45th part of the assembly 01-23-00 which is a subassembly of 01-20-00 which is an main assembly of 01-00-00 which is a subsystem of 00-00-00 the complete robot.
-
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/2f64d02e-b8e5-407d-98c3-3f315b71b9b0)
-
+**Don't remove mates at the expense of functionality or leave assemblies under defined. Under defined assemblies are worse for performance than adding more mates to fully define them.** (see [Configurations](#
   ### SS
 
 Subsystem Number: 
