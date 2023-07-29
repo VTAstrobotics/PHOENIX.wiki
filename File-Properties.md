@@ -24,6 +24,9 @@ We will use this file properties template to standardize properties and make it 
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f406cb82-afce-44c1-be5f-5cfdcc35201d)
 
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/34efb9fd-a065-45f4-b6c1-d1b9fd388f8f)
+
+
 You can type properties in each field or use the drop down. **Use the drop down whenever possible for consistency**. If you find you're manually inputting the same thing repeatedly you can [modify](#customizing_the_properties_tab) the template to include it in the drop down. 
 
 **Always put a "-" for properties you wish to leave blank this helps with formatting and consistency.**
