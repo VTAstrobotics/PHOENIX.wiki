@@ -3,7 +3,7 @@
 ***
 # Contents
   - [Purpose](#purpose)
-  - [Structure](#properties_template)
+  - [Properties Template](#properties_template)
     - [ID](#id)
     - [DESCRIPTION](#description)
     - [MATERIAL](#material)
@@ -57,7 +57,7 @@ Put the per unit cost of any purchased part. Estimate the per unit cost for thin
   ### NOTES
 Put whatever here. Instructions for making the part. Special descriptions of how to buy it. Whatever. Keep in mind it get's put in the drawing title block so don't write an essay. 
 
-  ##Drawings and BOM
+  ## Drawings and BOM
 All these custom properties can be put into drawing and table templates. 
 
 Bill of Materials (BOM):
