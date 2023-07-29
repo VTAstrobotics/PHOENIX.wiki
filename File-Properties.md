@@ -67,3 +67,8 @@ Bill of Materials (BOM):
 Title Block:
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/b07e46a1-c52e-4633-83c7-c83d80e7c9b8)
+
+<details>
+<summary>Propaganda</summary>
+Look how nice that looks. Very clean and professional. We should always use drawings whenever possible to make jack happy.  
+</details>
