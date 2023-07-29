@@ -17,7 +17,7 @@
  - [More About File Properties](#more-about-file-properties)
 
 ## Purpose
-File properties can be used to attach important information relevant to cad files. These properties can be displayed in drawing tables and title blocks. 
+File properties can be used to attach important information to cad files. These properties can be displayed in drawing tables and title blocks. 
 
 ## Properties Template
 We will use this file properties template to standardize properties and make it easier to view file properties. The template shows up in the SOLIDWORKS task bar (the annoying thing that you can never get to go away) as shown below. The properties tab for a part can be accessed with that part open or from an assembly containing that part by clicking on that part.
