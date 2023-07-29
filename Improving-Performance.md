@@ -6,7 +6,6 @@
   - [Example](#example)
   - [Lightweight Mode](#lightweight-mode)
   - [Mates](#mates)
-  - [Subassemblies](#subassemblies)  
   - [Parasolids](#Parasolids)
   - [Avoid In Context Editing](#avoid-in-context-editing)
   - [II](#ii)
@@ -52,7 +51,12 @@ You can also specify the mode in which you want to open an assembly in the open 
 
 Reducing the number of mates SOLIDWORKS has to solve in an assembly is a good way to improve performance. The two best ways to do this are [subassemblies](#subassemblies) and lock rotation. Using subassemblies reduces the number of mates SOLIDWORKS has to solve in the top level assembly. 
 
-**Don't remove mates at the expense of functionality or leave assemblies under defined. Under defined assemblies are worse for performance than adding more mates to fully define them.** (see [Configurations](#
+Lock Rotation:
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/bb259771-3696-45af-9828-0064707a563c)
+
+When making a concentric mate you can check the "lock rotation" option. This locks the current rotation of the faces relative to each other. If the parts aren't currently in the correct orientation you can us a parallel mate to alight them then delete that mate and change the the concentric mate to lock rotation. 
+
+**Don't remove mates at the expense of functionality or leave assemblies under defined. Under defined assemblies are worse for performance than adding more mates to fully define them.** (see [[Configurations]] for how to make movable and fully defined assemblies)
   ### SS
 
 Subsystem Number: 
