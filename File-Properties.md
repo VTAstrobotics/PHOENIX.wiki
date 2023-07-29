@@ -70,5 +70,5 @@ Title Block:
 
 <details>
 <summary>Propaganda</summary>
-Look how nice that looks. Very clean and professional. We should always use drawings whenever possible to make jack happy.  
+Look how nice that looks. Very clean and professional. We should always use drawings whenever possible to make Jack happy.  
 </details>
