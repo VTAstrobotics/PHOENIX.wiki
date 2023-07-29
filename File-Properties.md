@@ -14,6 +14,7 @@
     - [NOTES](#notes)
  - [Drawings and BOM](#drawings-and-bom)
  - [Customizing the Properties Tab](#customizing-the-properties-tab)
+ - [More About File Properties](#more-about-file-properties)
 
 ## Purpose
 File properties can be used to attach important information relevant to cad files. These properties can be displayed in drawing tables and title blocks. 
@@ -72,3 +73,30 @@ Title Block:
 <summary>Propaganda</summary>
 Look how nice that looks. Very clean and professional. We should always use drawings whenever possible to make Jack happy.  
 </details>
+
+  ## Customizing the Properties Tab
+![CAD documentation images](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/4202221f-41dd-4b4a-b444-fd9ca4f427f8)
+
+![CAD documentation images (1)](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/41ec5751-525d-42d5-892c-95a697559ba4)
+
+This will open this properties tab builder
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/a4e848d1-5d6b-4031-9b94-bb893582b168)
+
+From here you can create your own properties tab template or edit the existing template by opening that template (I recommend the second option). Then save the template to the file where solid works looks for custom properties template. 
+
+Things to keep in mind
+  - SOLIDWORKS requires a template for each file type (parts, assemblies, drawings, etc.) Make sure when you make an update you make each template match. 
+  - Tell someone (subteam lead or someone in leadership) when you change the template. This way we can send out an updated template that matches your change so everyone is on the same page.
+  - You might need to force the file properties tab to update. Do this by selecting "none" from the file properties template drop down (in the second picture) click "ok" then go back and select your template from the dropdown. 
+  - Honestly this is an annoying process. Feel free to DIY, but if it's getting frustrating reach out for help or just request that the template gets updated by leadership. 
+
+  ## More About File Properties
+You can see and edit all the file properties by selecting file properties under the file tab
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/d61b8a42-5f89-466a-9025-04bcf8c08cc1)
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/de110bee-bf9b-449c-8194-53d1e8f988e7)
+
+The properties template is setup to apply custom properties to all configurations, but different properties can be assigned for different configurations. Other properties like Mass are linked directly to the model. 
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/ea19380b-3161-4bc9-ac69-5f6d4da666f7)
