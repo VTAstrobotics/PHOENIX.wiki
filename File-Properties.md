@@ -102,6 +102,6 @@ You can see and edit all the file properties by selecting "file properties" unde
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/de110bee-bf9b-449c-8194-53d1e8f988e7)
 
-The properties template is setup to apply custom properties to all configurations, but different properties can be assigned for different configurations. Other properties like Mass are linked directly to the model. 
+The properties template is setup to apply custom properties to all configurations, but different properties can be assigned for different configurations. Other properties like mass are linked directly to the model. 
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/ea19380b-3161-4bc9-ac69-5f6d4da666f7)
