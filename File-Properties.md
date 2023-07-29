@@ -11,6 +11,7 @@
     - [SUPPLIER](#supplier)
     - [STOCK#](#stock)
     - [COST](#cost)
+    - [NOTES](#notes)
  - [Drawings and BOM](#drawings_and_bom)
  - [Customizing the Properties Tab](#customizing_the_properties_tab)
 
@@ -35,26 +36,21 @@ Put the description from the file name here (see Description in [[File Naming]].
 
 For any part that is custom made specify the material. **Also take the time to assign the material in SOLIDWORKS**; this will save you or someone else time trying to figure out how much your subsystem weighs. The drop down list has materials that we commonly use and often have on hand so they are good choices. If you need to use a different material consider listing a [supplier](#supplier) and [part#](#part) for where appropriate stock can be bought. 
 
-  ### II
-Index Number: Used for extraneous circumstances. Leave out if not needed.
+<details>
+<summary>Pro Tip</summary>
+It is always a good idea to consider a the stock a part will be made from. Don't design a .377" plate and make some one mill down a 7/16" plate just make it 3/8" in the first place. Stock with exotic dimensions might also be expensive and take longer to ship. Any subteam that goes over budget is a disgrace and their subteam lead should be relegated to writing wikis like a loser.
+</details>
 
-Examples:
-  - Parts of assemblies being treated as parts, 
-  - Different versions of the same part
-  - Parts saved in different formats(.stp, .DXF, .PDF, etc.)
+  ### SUPPLIER
+If the part is purchased list who sells it. If someone puts your input in google the supplier's website should be the first result.
 
-  ### Description
-The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
+  ### STOCK#
+This should be the part number or order text someone needs to find the information about this product or purchase it. If someone searches your input in the suppliers website this product should come up.
 
-Rules:
-  - Descriptions cannot include "-" or spaces. Use "_" for spaces
+  ### COST
+Put the per unit cost of any purchased part. Estimate the per unit cost for things ordered in bulk. The cost is not required for custom made parts, but feel free to estimate the cost of the stock to make it. **This doesn't need to be an exact cost it is just to give someone a general idea**. 
 
-  - Always put an "_" between the part (or index) number and the description
+  ### NOTES
+Put whatever here. Instructions for making the part. Special descriptions of how to buy it. Whatever. Keep in mind it get's put in the drawing title block so don't write an essay. 
 
-  - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
-
-Recommendations:
-  - The description should be a plane English description of the file that anyone with a reasonable technical background can understand (eg. BASE_PLATE or M4_SOCKET_HEAD)
-  - All letters should be uppercase unless that would interfere with the meaning (eg mm, in, or letters in stock numbers) 
-  - You do not need to include what assembly or subsystem the file is related to as this should be taken care of by the number.
-  - For stock parts include the stock number at the end of the description for redundancy. 
+##Drawings and BOM
