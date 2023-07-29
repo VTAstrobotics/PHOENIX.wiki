@@ -11,16 +11,18 @@
     - [SUPPLIER](#supplier)
     - [STOCK#](#stock)
     - [COST](#cost)
+ - [Drawings and BOM](#drawings_and_bom)
+ - [Customizing the Properties Tab](#customizing_the_properties_tab)
 
 ## Purpose
 File properties can be used to attach important information relevant to cad files. These properties can be displayed in drawing tables and title blocks. 
 
 ## Properties Template
-We will use this file properties template to standardize properties and make it easier to view file properties. 
+We will use this file properties template to standardize properties and make it easier to view file properties. The template shows up in the SOLIDWORKS task bar (the annoying thing that you can never get to go away) as shown below.
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f406cb82-afce-44c1-be5f-5cfdcc35201d)
 
-You can type properties in each field or use the drop down. **Use the drop down whenever possible so things match**. If you find you're manually inputting the same thing repeatedly you can modify the template to include it in the drop down. 
+You can type properties in each field or use the drop down. **Use the drop down whenever possible for consistency**. If you find you're manually inputting the same thing repeatedly you can [modify](#customizing_the_properties_tab) the template to include it in the drop down. 
   ### ID
 
 Put the first 8 characters of the file name here (see ID# in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.
@@ -31,6 +33,7 @@ Put the description from the file name here (see Description in [[File Naming]].
 
   ### MATERIAL
 
+For any part that is custom made specify the material. **Also take the time to assign the material in SOLIDWORKS**; this will save you or someone else time trying to figure out how much your subsystem weighs. The drop down list has materials that we commonly use and often have on hand so they are good choices. If you need to use a different material consider listing a [supplier](#supplier) and [part#](#part) for where appropriate stock can be bought. 
 
   ### II
 Index Number: Used for extraneous circumstances. Leave out if not needed.
