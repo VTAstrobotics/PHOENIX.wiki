@@ -56,15 +56,27 @@ Lock Rotation:
 
 When making a concentric mate you can check the "lock rotation" option. This locks the current rotation of the faces relative to each other. If the parts aren't currently in the correct orientation you can us a parallel mate to alight them then delete that mate and change the the concentric mate to lock rotation. 
 
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/542131ff-2888-47da-8518-065b7a76e93c)
+
+Locked rotation concentric mates show up with a filled in middle and rotation lock can be applied by right clicking
+
 **Don't remove mates at the expense of functionality or leave assemblies under defined. Under defined assemblies are worse for performance than adding more mates to fully define them.** (see [[Configurations]] for how to make movable and fully defined assemblies)
-  ### SS
+  
+  ### Parasolids
 
-Subsystem Number: 
-  - 01: Main scoring 
-  - 02: Secondary scoring
-  - 03: Drive/Chassis
+Parts with lots of features can be simplified by saving them as Parasolids then saving those Parasolids back to parts. This creates what I call a PARA file (*not a Parasolid the actual file type is still .prt*).
 
-Each subsystem will get its own folder, but **the subsystem number still needs to be included**.
+Original: (179 second rebuild time)
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/3c8ff489-ec76-4c5c-a53e-dcc05bd0fb4c)
+
+PARA: (.13 second rebuild time)
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/a94d1277-40b4-4fc1-8c8a-4ab44a8ba338)
+
+As you can see this improves the RAM performance of the part although it does not improve the graphics performance as SOLIDWORKS still has to draw all the edges the same. In doing this you loose the ability to change the features that created the model. **Always keep the original model!** When doing this always use an index number (see [[File Naming]]) and include "PARA" in the description. The new PARA file is not linked to the original file so if you make changes to the original you need to repeat the process to update the PARA file. You can also make new features in the PARA file just like any part file. 
+
+Save as dialogue:
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/5fc9777d-f5ee-40c2-8a9d-97ec0e951ddd)
+
 
   ### AA
 Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
