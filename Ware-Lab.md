@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To provide documentation surrounding Ware Lab specific procedures and policies.</h>
+<h2 align="center">Objective: To provide documentation about Ware Lab procedures and policies.</h>
 
 ***
 ## Contents
