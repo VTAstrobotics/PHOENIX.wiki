@@ -32,6 +32,10 @@ Put the first 8 characters of the file name here (see ID# in [[File Naming]].) *
 
 Put the description from the file name here (see Description in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.**
 
+  ### MANUFACTURING
+
+Input what manufacturing method(s) is required to make a custom part. This will help for planning what parts need longer lead times creating To-Do lists. Don't need to put anything if it only requires basic hand tools, but anything that requires, machine shop access, lots of time, or expertise should be listed. 
+
   ### MATERIAL
 
 For any part that is custom made specify the material. **Also take the time to assign the material in SOLIDWORKS**; this will save you or someone else time trying to figure out how much your subsystem weighs. The drop down list has materials that we commonly use and often have on hand so they are good choices. If you need to use a different material consider listing a [supplier](#supplier) and [part#](#part) for where appropriate stock can be bought. 
@@ -53,4 +57,13 @@ Put the per unit cost of any purchased part. Estimate the per unit cost for thin
   ### NOTES
 Put whatever here. Instructions for making the part. Special descriptions of how to buy it. Whatever. Keep in mind it get's put in the drawing title block so don't write an essay. 
 
-##Drawings and BOM
+  ##Drawings and BOM
+All these custom properties can be put into drawing and table templates. 
+
+Bill of Materials (BOM):
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/1a16c1b6-234d-4dbc-b68c-c5f9e68df1c4)
+
+Title Block:
+
+![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/b07e46a1-c52e-4633-83c7-c83d80e7c9b8)
