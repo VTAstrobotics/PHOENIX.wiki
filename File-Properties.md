@@ -40,7 +40,7 @@ Put the description from the file name here (see Description in [[File Naming]].
 
   ### MANUFACTURING
 
-Input what manufacturing method(s) is required to make a custom part. This will help for planning what parts need longer lead times creating To-Do lists. Don't need to put anything if it only requires basic hand tools, but anything that requires, machine shop access, lots of time, or expertise should be listed. 
+Input what manufacturing method(s) is required to make a custom part. This will help for planning what parts need longer lead times and creating To-Do lists. You don't need to put anything if it only requires basic hand tools, but anything that requires, machine shop access, lots of time, or expertise should be listed. 
 
   ### MATERIAL
 
