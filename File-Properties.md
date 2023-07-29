@@ -20,35 +20,17 @@ We will use this file properties template to standardize properties and make it 
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f406cb82-afce-44c1-be5f-5cfdcc35201d)
 
-##ID
+You can type properties in each field or use the drop down. **Use the drop down whenever possible so things match**. If you find you're manually inputting the same thing repeatedly you can modify the template to include it in the drop down. 
+  ### ID
 
-Put the first 8 characters of the file name here (see ID# in [[File Naming]].)
+Put the first 8 characters of the file name here (see ID# in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.
 
-  ### AA
-Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
+  ### DESCRIPTION
 
-*I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
+Put the description from the file name here (see Description in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.**
 
-Example:
+  ### MATERIAL
 
-![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/fbba0815-6d20-4908-835c-110eca4b310b)
-
-Notice how the assembly tree structure (left) is mirrored in the file explorer. *10 points to whomever can tell me the two things I did wrong in this example*
-
-<details>
-<summary>Stock Parts</summary>
-Purchased parts get a vendor number in place of a assembly number.
-
-98 [McMASTER-CARR](https://www.mcmaster.com/)
-
-97 [Andy Mark](https://www.andymark.com/)
-
-96 [Flipsky](https://flipsky.net/collections/e-skateboard)
-
-</details>
-
-  ### PP
-Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
 
   ### II
 Index Number: Used for extraneous circumstances. Leave out if not needed.
