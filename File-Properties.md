@@ -48,7 +48,7 @@ For any part that is custom made specify the material. **Also take the time to a
 
 <details>
 <summary>Pro Tip</summary>
-It is always a good idea to consider a the stock a part will be made from. Don't design a .377" plate and make some one mill down a 7/16" plate just make it 3/8" in the first place. Stock with exotic dimensions might also be expensive and take longer to ship. Any subteam that goes over budget is a disgrace and their subteam lead should be relegated to writing wikis like a loser.
+It is always a good idea to consider the stock a part will be made from. Don't design a .377" plate and make some one mill down 7/16" stock, just make it 3/8" in the first place. Also stock with exotic dimensions might also be expensive and take longer to ship. Any subteam that goes over budget is a disgrace and their subteam lead should be relegated to writing wikis like a loser.
 </details>
 
   ### SUPPLIER
@@ -88,7 +88,7 @@ This will open this properties tab builder
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/a4e848d1-5d6b-4031-9b94-bb893582b168)
 
-From here you can create your own properties tab template or edit the existing template by opening that template (I recommend the second option). Then save the template to the file where solid works looks for custom properties template. 
+From here you can create your own properties tab template or edit the existing template by opening that template (I recommend the second option). Then save the template to the file where SOLIDWORKS looks for custom properties template. 
 
 Things to keep in mind
   - SOLIDWORKS requires a template for each file type (parts, assemblies, drawings, etc.) Make sure when you make an update you make each template match. 
