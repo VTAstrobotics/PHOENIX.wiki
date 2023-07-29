@@ -30,6 +30,7 @@ In the shared **Google Drive**, the top-level folder has a `Documentation` subfo
 ## Tips, tricks, & avoiding pitfalls
 - For a link to a place within the same page, you can customize it, but the tag **cannot** have spaces.
 - SAVE! Commit early, commit often. You cannot save too much.
+- PLEASE choose your Wiki page names very carefully. I looked into it and it is currently impossible to change the name of the page without breaking all links to it. This means that every external link in existence would have to be updated, and that is not fun.
 
 ***
 
