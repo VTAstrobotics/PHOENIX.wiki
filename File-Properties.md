@@ -32,7 +32,7 @@ You can type properties in each field or use the drop down. **Use the drop down 
 **Always put a "-" for properties you wish to leave blank this helps with formatting and consistency.**
   ### ID
 
-Put the first 8 characters of the file name here (see ID# in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.
+Put the first 8 characters of the file name here (see ID# in [[File Naming]].) **Make sure this matches the file name or you won't be able to find your file based on a bill of materials.**
 
   ### DESCRIPTION
 
