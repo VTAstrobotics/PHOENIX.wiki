@@ -12,7 +12,7 @@
 For the **GitHub Wikis**, your two main tools to find docs are the `Documentation Directory` sidebar and the search tool above that under `Pages`. This is where all of the updated "intentional documentation" lives.
 > Intentional documentation means documentation created with the express purpose to teach, explain, or otherwise transfer information.
 
-In the shared Google Drive, the top-level folder has a `Documentation` subfolder. That subfolder has mostly been relocated here. Additionally, you can comb through the rest of the Google Drive folders for "unintentional documentation" which includes things like videos of past robots, papers, etc.
+In the shared **Google Drive**, the top-level folder has a `Documentation` subfolder. That subfolder has mostly been relocated here. Additionally, you can comb through the rest of the Google Drive folders for "unintentional documentation" which includes things like videos of past robots, papers, etc.
 
 ***
 
