@@ -97,7 +97,7 @@ Things to keep in mind
   - Honestly this is an annoying process. Feel free to DIY, but if it's getting frustrating reach out for help or just request that the template gets updated by leadership. 
 
   ## More About File Properties
-You can see and edit all the file properties by selecting file properties under the file tab
+You can see and edit all the file properties by selecting "file properties" under the file tab
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/d61b8a42-5f89-466a-9025-04bcf8c08cc1)
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/de110bee-bf9b-449c-8194-53d1e8f988e7)
