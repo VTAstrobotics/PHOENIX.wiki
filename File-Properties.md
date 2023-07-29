@@ -3,7 +3,7 @@
 ***
 # Contents
   - [Purpose](#purpose)
-  - [Properties Template](#properties_template)
+  - [Properties Template](#properties-template)
     - [ID](#id)
     - [DESCRIPTION](#description)
     - [MATERIAL](#material)
@@ -12,8 +12,8 @@
     - [STOCK#](#stock)
     - [COST](#cost)
     - [NOTES](#notes)
- - [Drawings and BOM](#drawings_and_bom)
- - [Customizing the Properties Tab](#customizing_the_properties_tab)
+ - [Drawings and BOM](#drawings-and-bom)
+ - [Customizing the Properties Tab](#customizing-the-properties-tab)
 
 ## Purpose
 File properties can be used to attach important information relevant to cad files. These properties can be displayed in drawing tables and title blocks. 
