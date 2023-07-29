@@ -22,5 +22,12 @@
 - [[Getting Weld Lab Access]]
 
 ### [[CAD and Data Management]]
+- [[Start Here]]
 - [[File Naming]]
 - [[File Properties]]
+- [[Setup]]
+- [[Improving Performance]]
+- [[General Tips]]
+- [[Weldments]]
+- [[Configurations]]
+- [[Drawings]]
