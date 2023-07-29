@@ -2,7 +2,7 @@
 ### [[Home]]
 - 
 ### [[Getting Started]]
-- [[How To Use]]
+- [[How To Use (START HERE!)]]
 - [[Template Header]]
 - [[Template Page]]
 - [[Markdown for Wikis]]
