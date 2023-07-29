@@ -24,6 +24,7 @@ In the shared **Google Drive**, the top-level folder has a `Documentation` subfo
   - This helps keep the pages organized and easy for others to find what they need, including FutureYou.
 - Similarly, add your new page to the corresponding header page.
   - Please take care to order them the same. Some of us have OCD.
+> **IMPORTANT NOTE: Please do not upload pictures or videos to GitHub Wiki if possible. Repositories have a limit of 5 GB.**
 
 ***
 
