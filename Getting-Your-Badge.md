@@ -14,3 +14,6 @@
 99.99% of the info is [here](https://drive.google.com/file/d/1eP9lZ-8XbpPOdjn7VFvBMhB9Q4yhHye5/view?usp=sharing).
 
 IDK why this is not linked on that document, but you can go [here](https://ehs.vt.edu/Trainings.html) for the EHS training.
+
+Test image below
+![VTAstro at Caterpillar / Alabama 2023 Competition](https://drive.google.com/file/d/1VP57u6UEHSano3c133HUwfTiMbs--qQ8/view?usp=sharing)
