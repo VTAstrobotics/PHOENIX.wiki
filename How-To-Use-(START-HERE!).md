@@ -27,6 +27,10 @@ In the shared **Google Drive**, the top-level folder has a `Documentation` subfo
 > **IMPORTANT NOTE: Please do not upload pictures or videos to GitHub Wiki if possible. Repositories have a limit of 5 GB.**
 Any red-colored links are broken, which either means the page does not exist (yet) or the page has changed names.
 
+### Adding Images (PLEASE READ THIS)
+You can quite easily add an image by uploading it to the GitHub repository, but this eats up valuable GitHub repository space.
+
+
 ***
 
 ## Tips, tricks, & avoiding pitfalls
