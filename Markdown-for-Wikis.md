@@ -53,3 +53,17 @@ EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
 `</details>`\
 ` `\
 Please note the empty lines after the `</summary>` and `</details>` closing tags.
+
+
+<details>
+<summary>Example image below</summary>
+
+![image-alt-text](https://drive.google.com/uc?export=view&id=1VP57u6UEHSano3c133HUwfTiMbs--qQ8)
+
+`<details>`\
+`<summary>Example image below</summary>`\
+` `\
+`![image-alt-text](https://drive.google.com/uc?export=view&id=1VP57u6UEHSano3c133HUwfTiMbs--qQ8)`\
+`</details>`\
+` `
+</details>
